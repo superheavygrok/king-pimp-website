@@ -3,83 +3,69 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>KING $PIMP | Eternal Pharaoh</title>
+    <title>KING $PIMP | Eternal Pharaoh of Solana</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;600&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600&display=swap');
+        
         body {
-            font-family: 'Inter', sans-serif;
-            background: #0a0503;
+            font-family: 'Inter', system_ui, sans-serif;
+            background: #0a0503 url('https://i.natgeofe.com/n/eb7732cc-fc0d-4614-a9a4-e4bf417142bc/12801.jpg') center/cover fixed;
             color: #d4b48c;
         }
-        .pyramid-bg {
-            background: linear-gradient(rgba(10,5,3,0.95), rgba(15,8,5,0.98)),
-                        url('https://picsum.photos/id/1015/2000/1200') center/cover fixed;
+        
+        .overlay {
+            background: linear-gradient(to bottom, rgba(10,5,3,0.85), rgba(20,10,5,0.95));
         }
-        .gold { color: #f5c242; text-shadow: 0 0 40px #f5c242; }
-        .pharaoh {
-            box-shadow: 0 0 100px rgba(245,194,66,0.7);
-            border: 12px solid #3f2a1e;
+        
+        .gold {
+            color: #f5c242;
+            text-shadow: 0 0 40px #f5c242;
+        }
+        
+        .pharaoh-frame {
+            border: 12px solid #3a2a1f;
+            box-shadow: 0 0 120px rgba(245, 194, 66, 0.8);
+        }
+        
+        .section {
+            background: rgba(15, 8, 5, 0.9);
         }
     </style>
 </head>
-<body class="pyramid-bg min-h-screen">
+<body class="min-h-screen overflow-x-hidden">
 
-    <!-- NAV -->
+    <!-- NAVBAR -->
     <nav class="fixed top-0 w-full bg-black/95 backdrop-blur-lg border-b border-[#f5c242]/30 z-50">
         <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
             <div class="flex items-center gap-4 text-3xl">
                 𓂀 <span class="gold font-bold tracking-widest">KING $PIMP</span>
             </div>
-            <div class="hidden md:flex gap-8 text-sm uppercase tracking-widest font-medium">
-                <a href="#legend" class="hover:gold">The Legend</a>
-                <a href="#tokenomics" class="hover:gold">Tokenomics</a>
-                <a href="#revshare" class="hover:gold">RevShare</a>
-                <a href="#buy" class="hover:gold">Buy $PIMP</a>
+            <div class="hidden md:flex gap-8 text-sm uppercase tracking-widest">
+                <a href="#legend" class="hover:text-[#f5c242]">THE LEGEND</a>
+                <a href="#tokenomics" class="hover:text-[#f5c242]">TOKENOMICS</a>
+                <a href="#revshare" class="hover:text-[#f5c242]">REVSHARE</a>
+                <a href="#buy" class="hover:text-[#f5c242]">BUY $PIMP</a>
             </div>
             <a href="https://revshare.dev/token/2KbnwezaMyjasNVNRR1Mj7XXDwiafo8kmEheMcAncREV" target="_blank"
-               class="bg-[#f5c242] hover:bg-amber-300 text-black px-8 py-3 rounded-3xl font-bold">LAUNCHPAD</a>
+               class="bg-[#f5c242] text-black px-8 py-3 rounded-3xl font-bold hover:bg-amber-300">LAUNCHPAD</a>
         </div>
     </nav>
 
-    <!-- HERO -->
-    <section class="min-h-screen flex items-center pt-20">
-        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+    <!-- HERO - PYRAMID STYLE -->
+    <section class="min-h-screen flex items-center relative pt-20">
+        <div class="absolute inset-0 overlay"></div>
+        
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center relative z-10">
             <div class="space-y-8">
-                <div class="inline-flex items-center gap-3 bg-black/70 px-6 py-3 rounded-3xl border border-[#f5c242]/40">
-                    <span class="text-green-400 animate-pulse">●</span>
-                    LIVE ON REVSHARE • SOLANA
+                <div class="inline-flex items-center gap-3 bg-black/70 px-6 py-3 rounded-full border border-[#f5c242]/50">
+                    <span class="text-green-400">●</span> LIVE ON REVSHARE • SOLANA
                 </div>
                 
                 <h1 class="text-7xl md:text-8xl leading-none font-bold gold">KING<br>$PIMP</h1>
-                <p class="text-3xl text-amber-100">The Eternal Pharaoh has arrived.<br>Enter the Pyramid.</p>
+                <p class="text-3xl text-amber-100 max-w-lg">The Eternal Pharaoh has arrived.<br>Enter the Pyramid of Power.</p>
                 
                 <div class="flex flex-wrap gap-4">
                     <a href="https://revshare.dev/token/2KbnwezaMyjasNVNRR1Mj7XXDwiafo8kmEheMcAncREV" target="_blank"
-                       class="bg-[#f5c242] text-black px-10 py-5 rounded-3xl font-bold text-xl flex items-center gap-3 hover:scale-105 transition">
-                        👑 ENTER THE PYRAMID
-                    </a>
-                    <button onclick="copyCA()" class="border-2 border-[#f5c242] px-8 py-5 rounded-3xl font-bold hover:bg-white/10">
-                        CA: 2Kbnw...cREV
-                    </button>
-                </div>
-            </div>
-
-            <!-- Pharaoh Image -->
-            <div class="flex justify-center">
-                <img src="https://i.imgur.com/0z3vL8k.jpeg" 
-                     alt="King PIMP Pharaoh" 
-                     class="pharaoh w-full max-w-md rounded-3xl">
-            </div>
-        </div>
-    </section>
-
-    <script>
-        function copyCA() {
-            navigator.clipboard.writeText("2KbnwezaMyjasNVNRR1Mj7XXDwiafo8kmEheMcAncREV");
-            alert("Contract Address Copied! 📋");
-        }
-    </script>
-</body>
-</html>
+                       class="bg
